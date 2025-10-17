@@ -376,6 +376,8 @@ Este projeto contribuiu para a produção de conhecimento científico na área d
 
 ### Artigos Publicados
 - **[Avaliação dos indicadores antropométricos e hematológicos](https://repositorio.ufc.br/handle/riufc/57355)** - Repositório Institucional UFC
+- **[Efeito da imunossupressão sobre a atividade de enzimas de avaliação da função hepática...](https://periodicos.unichristus.edu.br/jhbs/article/view/5771)** - Revista de Saúde e Ciências Biológicas
+- **[Perfil da infecção por poliomavírus em pacientes transplantados renais...](https://periodicos.unichristus.edu.br/jhbs/article/view/5445)** - Revista de Saúde e Ciências Biológicas
 
 *Para mais informações sobre publicações relacionadas ao projeto, consulte o repositório institucional da UFC.*
 
